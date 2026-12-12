@@ -1,0 +1,40 @@
+body{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+#heading{
+    background-color: rgb(88, 1, 88);
+    padding:15px 20px;
+    height:auto;
+    width:450px;
+    margin:0 auto;
+    border-radius:30px;
+    
+}
+#details{
+    background-color: lavender;
+    height:200px;
+    padding: 15px 20px;
+    width:450px;
+    margin: 0 auto;
+    border-radius: 30px;
+    margin-top: 20px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    align-items:center;
+    gap:8px;
+
+}
+#age-calculator{
+    color:white;
+    font-size:50px;
+}
+#words{
+    color:white;
+}
+#result{
+    border-radius: 15px;
+    background-color: whitesmoke;
+}
