@@ -9,7 +9,7 @@ let songs = [
         name: 'song 2',
         path: 'Song 2.mp3',
         artist: 'artist 2',
-        cover: 'images/cover 2.png'
+        cover: 'cover 2.png'
     },
     {
         name: 'song 3',
