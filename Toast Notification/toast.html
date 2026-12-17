@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="UTF-8" content="width=device-width, initial-scale=1.0">
+    <title>Toast Notifaction</title>
+    <link rel="stylesheet" href="toast.css">
+</head>
+<body>
+    <div class="buttons">
+        <button onclick="showtoast(successmsg)">Success</button>
+        <button onclick="showtoast(errormsg)">Error</button>
+        <button onclick="showtoast(Invalidmsg)">Invalid</button>
+    </div>
+    <div id="toast-box"></div>
+<script>
+    let toastbox=document.getElementById("toast-box");
+    let successmsg='Successfully submitted';
+    let errormsg='Please fix the error!';
+    let Invalidmsg='Invalid input,check again';
+    
+function showtoast(msg){
+   let toast= document.createElement('div');
+   toast.classList.add('Toast');
+   toast.innerHTML=msg;
+   toastbox.appendChild(toast);
+}    
+</script>
+</body>
+</html>
